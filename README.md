@@ -170,6 +170,11 @@ See [Deployment Guide](docs/deployment_guide.md) for detailed instructions.
 ## 🔧 Configuration
 
 ### Environment Variables
+Copy the example file, then add your TMDB API key to `.env`:
+```bash
+cp .env.example .env
+```
+
 ```bash
 # Required for data collection (optional for demo)
 TMDB_API_KEY=your_tmdb_api_key_here
